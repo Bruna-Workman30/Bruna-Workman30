@@ -1,16 +1,15 @@
-## Hi there 👋
+# Greetings, I'm Bruna-Workman30 🚀
 
-<!--
-**Bruna-Workman30/Bruna-Workman30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer who loves thrifting
 
-Here are some ideas to get you started:
+**Random fact:** I think naming things is the hard part.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Loves self-hosting and tea. Happiest with a coffee and a blank page.
+
+**Things I build with:** Rust, C++, Python, Go & Rust, Rust & Linux, Bash, C & Linux
+
+**Right now:** Around Leuven; Building a notes app; Exploring side projects.
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
